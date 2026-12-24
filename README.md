@@ -1,6 +1,7 @@
 **My Apps:** 
 [Markup](https://github.com/nikstar/Markup) &middot; 
 [Sweep](https://github.com/nikstar/sweep) &middot; 
+[Scratchpad](https://github.com/nikstar/scratchpad-app) &middot; 
 [G Reader](https://github.com/nikstar/greader) &middot;
 [Healthy Twitter](https://github.com/nikstar/healthy-twitter) &middot; 
 [Caffeinate](https://github.com/nikstar/Caffeinate) &middot; 
